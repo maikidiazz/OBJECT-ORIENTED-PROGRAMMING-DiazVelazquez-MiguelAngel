@@ -1,0 +1,11 @@
+Lab 11 automated execution check
+==============================
+
+PASS - 1. Successful withdrawal
+PASS - 2. Product code not found
+PASS - 3. Zero quantity
+PASS - 4. Negative quantity
+PASS - 5. Insufficient stock
+PASS - 6. Text instead of number
+
+PASS - Stock integrity checks: invalid operations did not modify stock.
